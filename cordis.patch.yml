@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-jwt-audit
+      name: "dsh-jwt-audit"

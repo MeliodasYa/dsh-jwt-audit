@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340">
+  <rect width="880" height="340" rx="22" fill="#F5F5F7"/>
+  <rect x="20" y="20" width="840" height="54" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <rect x="36" y="33" width="28" height="28" rx="8" fill="#5856d6"/>
+  <path d="M11.5 12L10.9 14L9.3 15.4L7.2 15.4L5.4 14L4.5 12L5.4 10L7.2 8.6L9.3 8.6L10.9 10L11.5 12M11.5 12L20 12M16.5 12L16.5 15M19.5 12L19.5 15" transform="translate(38 35) scale(1)" fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#1D1D1F">JWT Audit</text>
+  <text x="76" y="62" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Unverified decode · alg none · Missing algorithms · Hardcoded Secret · No exp · localStorage</text>
+  <rect x="716" y="34" width="128" height="26" rx="13" fill="#0071E3"/>
+  <text x="780" y="51" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">Audit JWT Usage</text>
+  <rect x="20" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="36" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Files</text>
+  <text x="36" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#1D1D1F" font-variant-numeric="tabular-nums">39</text>
+  <rect x="234" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="250" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">JWT Flaws</text>
+  <text x="250" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#D70015" font-variant-numeric="tabular-nums">6</text>
+  <rect x="448" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="464" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Checks</text>
+  <text x="464" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600" fill="#0071E3" font-variant-numeric="tabular-nums">6 Rules Active</text>
+  <rect x="662" y="88" width="198" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="678" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Helpers</text>
+  <text x="678" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600" fill="#248A3D" font-variant-numeric="tabular-nums">verifyToken()</text>
+  <rect x="20" y="176" width="840" height="144" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="38" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#D70015">auth.ts:14:16 — JWT_DECODE_WITHOUT_VERIFY (const user = jwt.decode(token))</text>
+  <text x="38" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#D70015">api.py:22:12 — JWT_ALGORITHM_CONFUSION (jwt.decode(token, key) without algorithms=[...])</text>
+  <text x="38" y="259" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#B25000">login.js:9:10 — JWT_NO_EXPIRY (jwt.sign(payload, key) without expiresIn)</text>
+  <text x="38" y="287" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#248A3D">HELPERS READY — RS256 · iss/aud pinned · 15m TTL · algorithms allowlist</text>
+</svg>
